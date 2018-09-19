@@ -206,5 +206,19 @@
 
 ### 1. 동위 선택자
 * HTML 태그 계층구조를 고려하여 동등한 위치에 있는 태그요소를 선택한다.
-* EX) `h3~div { font-size: 10px }`
-*     `h3+div { font-size: 20px }`
+* EX) `h3~div { font-size: 10px }` : h3 뒤에 있는 모든 div 선택
+*     `h3+div { font-size: 20px }` : h3 바로 뒤에 있는 div 선택
+
+### 2. 반응 선택자
+* 웹 사이트를 이용하는 사용자의 반응에 따라 HTML 태그 요소를 선택한다.
+* EX) `:hover` 마우스가 태그 위에 올라왔을 때 선택된다.
+* EX) `.hoverSel:hover {`
+			`font-size:2em;`
+			`color:#ff0000;`
+			`font-weight:bolder;`
+		`}`
+
+### 3. 상태 선택자
+* HTML 태그 요소의 상태에 따라서 선택한다.
+* EX) `:focus` 초점이 맞추어진 상태
+* EX) `:cheked` input태그중 checked 상태
