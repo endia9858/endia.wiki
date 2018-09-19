@@ -206,5 +206,5 @@
 
 ### 1. 동위 선택자
 * HTML 태그 계층구조를 고려하여 동등한 위치에 있는 태그요소를 선택한다.
-* EX) h3~div { font-size: 10px }
-      h3+div { font-size: 20px }
+* EX) `h3~div { font-size: 10px }`
+*     `h3+div { font-size: 20px }`
